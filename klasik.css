@@ -230,9 +230,14 @@
     .seri{margin-bottom:6px}
     .ack{grid-template-columns:1fr;gap:2px}
     .ack button span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    
+    .ack.ack-bas{margin-top:-4px;margin-bottom:-4px}
+    .ack.ack-bas .cs-bas{font-size:11.5px;line-height:1.2;padding-bottom:1px}
   }
   
   @media(max-width:1180px){.cip.sube{display:none}}
+  
+  @media(min-width:901px) and (max-width:1180px){.oz{min-height:990px}}
   @media(max-width:900px){
     .ust{height:auto;min-height:56px;padding:8px 12px}
     .oz-alt{grid-template-columns:1fr}
