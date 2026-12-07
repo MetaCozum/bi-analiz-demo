@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr" data-duzen="klasik">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BI Analiz tek ekran</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Geist:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stil.css">
+<link rel="stylesheet" href="stil2.css">
+<link rel="stylesheet" href="klasik.css">
+<script src="onyukle.js"></script>
+</head>
+<body>
+<div class="app" id="app">
+  <aside class="sol" id="sol" aria-label="Rapor sayfaları">
+    <div class="sol-bas">
+      <div class="marka"><b>Örnek İşletme</b><span>BI Analiz</span></div>
+      <button class="sol-kapat" id="solKapat" aria-label="Sayfa listesini kapat">×</button>
+    </div>
+    <nav class="liste-sol" id="listeSol"></nav>
+    <div class="sol-alt">
+      <span>Tasarım demosu · örnek veri</span>
+      <button class="link" id="sifirla">Demoyu sıfırla</button>
+    </div>
+  </aside>
+  <div class="ana">
+    <header class="ust">
+      <button class="sol-ac" id="solAc" aria-label="Sayfa listesini aç">☰ Sayfalar</button>
+      <div class="yer" id="yer"></div>
+      <div class="gez" role="group" aria-label="Sayfalar arasında geç">
+        <button id="geri" aria-label="Önceki sayfa">‹</button>
+        <span class="num" id="sayac"></span>
+        <button id="ileri" aria-label="Sonraki sayfa">›</button>
+      </div>
+      <div class="tutamak">
+        <button class="cip" id="donemDug" aria-haspopup="true" aria-expanded="false"></button>
+        <div class="acilir" id="donemMenu" hidden></div>
+      </div>
+      <span class="cip sube">Örnek Şube</span>
+      <div class="tutamak">
+        <button class="cip uc" id="ucDug" aria-haspopup="true" aria-expanded="false" aria-label="Diğer ayarlar: kıyas, kırılım, görünüm, verileri güncelle">⋯</button>
+        <div class="acilir sag" id="ucMenu" hidden></div>
+      </div>
+    </header>
+    <div class="cizgi-y" id="cizgiY" aria-hidden="true"></div>
+    <main class="sayfa" id="sayfa" tabindex="-1"></main>
+  </div>
+  <div class="perde-sol" id="perdeSol" hidden></div>
+  <div class="scrim" id="scrim" hidden></div>
+  <aside class="panel" id="panel" role="dialog" aria-modal="true" aria-labelledby="pT" hidden>
+    <div class="ph"><div><div class="pk" id="pK"></div><h2 id="pT"></h2></div><button class="x" id="kapat" aria-label="Kapat">×</button></div>
+    <div class="pb" id="pB"></div>
+    <div class="pa" id="pA"></div>
+  </aside>
+  <div class="bildirim" id="bildirim" role="status" aria-live="polite" hidden></div>
+</div>
+<script src="temel.js"></script>
+<script src="veri.js"></script>
+<script src="veri2.js"></script>
+<script src="veri3.js"></script>
+<script src="derin.js"></script>
+<script src="envanter.js"></script>
+<script src="uretim.js"></script>
+<script src="grafik.js"></script>
+<script src="tablo.js"></script>
+<script src="panel.js"></script>
+<script src="tahmin.js"></script>
+<script src="ozet.js"></script>
+<script src="icerik.js"></script>
+<script src="icerik2.js"></script>
+<script src="sayfalar1.js"></script>
+<script src="sayfalar2.js"></script>
+<script src="sayfalar3.js"></script>
+<script src="sayfalar4.js"></script>
+<script src="sayfalar5.js"></script>
+<script src="sayfalar6.js"></script>
+<script src="sayfalar7.js"></script>
+<script src="uygulama.js"></script>
+</body>
+</html>
