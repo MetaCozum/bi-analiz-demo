@@ -43,6 +43,7 @@
   .ls.alt:hover{background:none;color:var(--ink)}
   .ls.alt[aria-current=page]{background:none;box-shadow:none;border-left-color:var(--yesil);color:var(--ink);font-weight:600}
   .ls.alt+.ls:not(.alt){margin-top:4px}
+  .ls-hazir{padding:6px 10px;font-size:12.5px;color:var(--ink)}
   .ls .sy,.ls[aria-current=page] .sy{min-width:22px;padding:1px 7px;border-radius:999px;background:var(--segment);color:var(--sonuk);font-size:12px;font-weight:400;text-align:center}
   .sol-alt{border-top:1px solid var(--line);font-size:12.5px;color:var(--sonuk);padding:12px 22px 14px}
   .sol-alt .link{color:var(--yesil);font-weight:600}
@@ -67,6 +68,10 @@
   .sec::before{display:none}
   .sec[aria-checked=true]{box-shadow:inset 0 0 0 1px var(--yesil);font-weight:550}
   .sec small{color:var(--sonuk)}
+  .ke-yil{padding:6px 8px}
+  .ke-ay{border-radius:8px;border-color:var(--cizgi2)}
+  .ke-ay[aria-checked=true]{background:var(--bg);color:var(--ink);border-color:var(--yesil);box-shadow:inset 0 0 0 1px var(--yesil);font-weight:550}
+  .ke-not{margin:6px 8px 4px}
   
   .sayfa{padding:20px 28px}
   .oz{gap:16px}
@@ -249,3 +254,8 @@
 }
 :root[data-duzen=klasik][data-kisa] .ceyrek{padding:0 12px}
 :root[data-duzen=klasik][data-kisa] .ceyrek b{font-size:13px}
+:root[data-duzen=klasik]{
+  .ksim{width:22px;height:22px;border-radius:7px;border-color:var(--line);color:var(--ink)}
+  .ksim.xls{border-color:var(--line)}
+  .blk>.bb:has(>.karac)>h2{min-width:min-content}
+}
