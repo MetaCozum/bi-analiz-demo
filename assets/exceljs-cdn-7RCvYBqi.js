@@ -1,0 +1,1 @@
+var e=(await new Promise((e,t)=>{if(window.ExcelJS){e(window.ExcelJS);return}let n=document.createElement(`script`);n.src=`https://cdnjs.cloudflare.com/ajax/libs/exceljs/4.4.0/exceljs.min.js`,n.onload=()=>window.ExcelJS?e(window.ExcelJS):t(Error(`ExcelJS yüklenmedi`)),n.onerror=()=>t(Error(`ExcelJS yüklenemedi`)),document.head.appendChild(n)})).Workbook;export{e as Workbook};
